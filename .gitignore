@@ -1,0 +1,21 @@
+# Environnements Python
+.venv/
+.venv-1/
+venv/
+env/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Fichiers générés par CatBoost
+catboost_info/
+dataset/catboost_info/
+
+# Fichiers système
+.DS_Store
+Thumbs.db

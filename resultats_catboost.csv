@@ -1,0 +1,2 @@
+modele,exactitude_test,f1_macro_test,exactitude_cv_moy,exactitude_cv_std,f1_macro_cv_moy,f1_macro_cv_std,temps_entrainement_s
+CatBoost,0.8349282296650717,0.8328890101919868,0.8334340328352304,0.016454738196002388,0.8282512809864994,0.01856224360653054,51.3
