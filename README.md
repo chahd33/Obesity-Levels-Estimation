@@ -17,6 +17,7 @@ Projet universitaire de classification multiclasse visant à prédire le niveau 
 |---|---|
 | `dataset/ObesityDataSet.csv` | Jeu de données brut ; la cible d'origine est `NObeyesdad`. |
 | `analyse_exploratoire_obesity.py` | Analyse exploratoire, retrait des doublons exacts et génération du split commun. |
+| Analyse_Exploratoire_Obesity.ipynb | Version interactive de l'analyse exploratoire, organisée en cellules Markdown et Python pour faciliter l'exécution et la visualisation des résultats étape par étape. |
 | `train.csv`, `test.csv` | Jeux d'entraînement et de test générés à la racine du projet. |
 | `dataset/svm.ipynb` | Entraînement et évaluation du SVM. |
 | `dataset/catboost_obesity.ipynb` | Entraînement et évaluation de CatBoost. |
